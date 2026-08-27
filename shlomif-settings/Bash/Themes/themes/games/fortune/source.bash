@@ -15,6 +15,7 @@ b="$build"
 
 export FCS_USE_TEST_RUN=1
 export FORTUNE_TEST_TIDY=1
+_enable_git_info_prompt="always"
 
 cd "$this"
 
