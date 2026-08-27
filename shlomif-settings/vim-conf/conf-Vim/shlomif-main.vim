@@ -928,3 +928,5 @@ function Shlomif_TT2_minusify()
     s/\v(\[\%)( )/\1-\2/g
     s/\v( )(\%\])/\1-\2/g
 endfunction
+
+set path+=t/lib
