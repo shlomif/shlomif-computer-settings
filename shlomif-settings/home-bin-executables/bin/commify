@@ -7,11 +7,11 @@ import sys
 
 locale.setlocale(locale.LC_ALL, '')
 
-r = re.compile(r'([1-9]\d*)((?:\.\d+)?)')
+r = re.compile(r'(\A|[^\d\.,])([1-9]\d*)((?:\.\d+)?)')
 try:
     for li in sys.stdin:
         sys.stdout.write(r.sub(
-            lambda m: format(int(m.group(1)), "n")+m.group(2), li))
+            lambda m: m.group(1)+format(int(m.group(2)), "n")+m.group(3), li))
         sys.stdout.flush()
 except BaseException:
     pass
