@@ -6,4 +6,4 @@
 # Distributed under the terms of the MIT license.
 #
 
-git hub clone https://github.com/shlomif/cpython
+gh repo clone https://github.com/shlomif/cpython
