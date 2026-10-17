@@ -375,6 +375,8 @@ try_ncu()
     ncu --upgrade
     npm install
     rebuild |& tee "${HOME}/hp-rebuild-output1.txt"
+    build_cmd
+    partial_rebuild_and_stable_upload
     )
 }
 
