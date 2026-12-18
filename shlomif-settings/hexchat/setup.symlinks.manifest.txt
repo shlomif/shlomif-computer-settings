@@ -1,1 +1,0 @@
-symlink from ~/.config/hexchat/hexchat.conf to ./hexchat.conf
